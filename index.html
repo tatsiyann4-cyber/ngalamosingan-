@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Boutique d'iPhone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header>
+        <div class="logo" style="font-weight:600; font-size:1.4em;">
+            <span style="color:#0da40d;">📱</span> Boutique d'iPhone
+        </div>
+        <nav>
+            <button onclick="window.location='#products'">Produits</button>
+            <button onclick="window.location='#contact'">Contact</button>
+            <button onclick="showCart()">
+                🛒 Panier <span id="cart-count">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Section Accueil / Hero -->
+    <section class="accueil-section">
+        <div class="accueil-content">
+            <h1 class="brand-title">Boutique d'iPhone</h1>
+            <p class="brand-desc">
+                Trouvez l'iPhone qui vous correspond, au meilleur prix !
+            </p>
+            <p class="brand-details">
+                Derniers modèles, offres spéciales, livraison rapide partout au Cameroun
+            </p>
+            <a href="#products" class="cta-btn">
+                <span class="cta-icon">📱</span>
+                Découvrir la collection
+            </a>
+        </div>
+        <div class="accueil-image">
+            <img src="phone .png" alt="iPhones tendance" />
+        </div>
+    </section>
+
+    <!-- Catalogue Produits -->
+    <main>
+        <h2 style="text-align:center; margin-bottom:1.5em;">Nos iPhones</h2>
+        <div id="products"></div>
+    </main>
+
+    <!-- Panier -->
+    <div id="cart" class="hidden">
+        <h2>Votre panier</h2>
+        <ul id="cart-items"></ul>
+        <div>
+            Total : <span id="cart-total">0</span> €
+        </div>
+        <button onclick="hideCart()">Fermer</button>
+    </div>
+
+    <!-- Section Contact stylisée -->
+    <section id="contact" class="contact-section">
+        <div class="contact-info">
+            <div class="info-block">
+                <span class="icon location"></span>
+                <div>
+                    <span class="info-title">Adresse</span>
+                    <span class="info-desc">Douala, Cameroun</span>
+                </div>
+            </div>
+            <div class="info-block">
+                <span class="icon phone"></span>
+                <div>
+                    <span class="info-title">Téléphone</span>
+                    <span class="info-desc">+237 693573815</span>
+                </div>
+            </div>
+            <div class="info-block">
+                <span class="icon mail"></span>
+                <div>
+                    <span class="info-title">Email</span>
+                    <span class="info-desc">mathiewnzeudam925@gmail.com</span>
+                </div>
+            </div>
+        </div>
+        <div class="contact-actions">
+            <h2 class="contact-title">Contactez-nous</h2>
+            <a class="contact-btn whatsapp" href="https://wa.me/237693573815" target="_blank"><span class="icon whats"></span> WhatsApp</a>
+            <a class="contact-btn call" href="tel:+237693573815"><span class="icon call"></span> Appeler</a>
+            <a class="contact-btn email" href="mailto:mathiewnzeudam925@gmail.com"><span class="icon mail"></span> Email</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Boutique d'iPhone. Tous droits réservés.
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
